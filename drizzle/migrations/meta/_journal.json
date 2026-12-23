@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796043619030,
+      "tag": "0000_create_liquidation_inventory",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796052359210,
+      "tag": "0001_add_product_code_to_inventory_items",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796087776093,
+      "tag": "0002_merge_inventory_by_code_variant_details",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796184056011,
+      "tag": "0003_shared_inventory_conditions",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797315439904,
+      "tag": "0004_public_readonly_ft_catalog",
+      "breakpoints": true
+    }
+  ]
+}

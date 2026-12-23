@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "Thanh Lý FT — Kiểm kê hàng thanh lý",
+  "short_name": "Thanh Lý FT",
+  "description": "Ứng dụng kiểm kê hàng thanh lý: quét mã, chụp ảnh tự nén, lưu tạm offline và xuất Excel có ảnh.",
+  "lang": "vi",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7f6f2",
+  "theme_color": "#c8551d",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
